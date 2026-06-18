@@ -1,0 +1,526 @@
+{
+  "33397beba4f1134dca2d0cab661e9360": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "evaluating alternatives at this point",
+      "raised this issue three times",
+      "team has basically stopped using the platform"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states they are 'evaluating alternatives' and team adoption has halted, indicating imminent churn risk after repeated unresolved API issues."
+  },
+  "97f592e7e9c90f5bab2f376566f6b85a": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "adoption has dipped",
+      "find the new dashboard confusing"
+    ],
+    "llm_risk_level": "low",
+    "rationale": "Confusion with new dashboard caused minor adoption dip, but customer explicitly states it is 'not blocking' and framed as temporary adjustment."
+  },
+  "e8fad682e087e448497b446353ff7b60": {
+    "sentiment": "positive",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "excited to roll it out",
+      "two more teams"
+    ],
+    "llm_risk_level": "low",
+    "rationale": "Customer expresses enthusiasm and plans to expand usage across two more teams, indicating strong engagement and growth intent."
+  },
+  "ddafc087d759d02f7ace43f966c3da9c": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "export feature has been flaky",
+      "recurring annoyance",
+      "couple of people on the team"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "The export feature being 'flaky' and a 'recurring annoyance' for multiple team members signals growing friction that could escalate if unresolved."
+  },
+  "6dc58ed33d33ef833f13f7720fca6fec": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "workflows changed",
+      "few people struggling",
+      "rocky couple of weeks"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Customer reports 'rocky couple of weeks' and team struggling with workflow changes, indicating friction but no explicit churn intent."
+  },
+  "fff9ce65e1f430248130302fec5769a9": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": true,
+    "key_signals": [
+      "evaluating alternatives",
+      "ending the contract early",
+      "unreliable for weeks"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states they are evaluating alternatives and requests early contract termination after weeks of platform unreliability."
+  },
+  "9bebba6a8fa921db8449dafcb7441b7c": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "sluggish during peak hours",
+      "few people mentioned it"
+    ],
+    "llm_risk_level": "low",
+    "rationale": "Customer reports intermittent performance issues but uses mild language ('a little sluggish') with no cancellation intent or urgency expressed."
+  },
+  "d46b847b957bde743c055e61b9adb2a0": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "second time this has happened",
+      "didn't match our plan"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated billing discrepancy ('second time this has happened') signals process failure that could erode trust if unresolved."
+  },
+  "ca1db898b2bca1d8eec28d38c28a69b4": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "intermittent sync issues again",
+      "raised this last month too"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Recurring sync issues raised last month indicate a persistent unresolved problem, suggesting growing frustration and potential churn risk if unaddressed."
+  },
+  "2463f5ea8ec82f622d831d1040084708": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": true,
+    "key_signals": [
+      "trialling a competitor",
+      "ROI isn't there for us",
+      "send through our contract terms"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states they are trialling a competitor, citing export failures and cost increases, and is requesting contract terms indicating imminent cancellation."
+  },
+  "47a3537a7d0422a16ad5b8b3b892f9fc": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "slower than we'd like",
+      "noticed across the team"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Team-wide awareness of slower response times suggests growing dissatisfaction that could escalate if unaddressed, though no critical issues cited."
+  },
+  "004091fc78121ae91c078230ffb94d08": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "took longer than expected",
+      "more painful than we'd like",
+      "hit a few snags"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Customer reports resolved integration difficulties but flags negative onboarding experience with 'more painful than we'd like,' suggesting latent dissatisfaction risk."
+  },
+  "50e88941e85e4b138f87f70322742300": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": true,
+    "key_signals": [
+      "thinking about cancelling at renewal",
+      "usage has dropped to almost nothing",
+      "value isn't there"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states cancellation intent at renewal, cites broken integration, near-zero usage, and perceived lack of value while requesting senior escalation."
+  },
+  "72134c3d97d352c880a9ca0be5540632": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "same permissions bug",
+      "flagged it before",
+      "minor blocker"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Recurring unresolved permissions bug previously flagged indicates growing frustration, though 'minor blocker' and polite tone suggest limited immediate churn risk."
+  },
+  "80a0b1f8bb43f17891fcb90ac1eaebab": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "bounce between agents",
+      "back-and-forth is frustrating",
+      "frustrating for the team"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Customer expresses team-wide frustration with ticket routing inefficiency, though issues do get resolved, indicating dissatisfaction without immediate churn intent."
+  },
+  "0f5e56eb926f05f2a8f5ea57a9280861": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "keeps breaking",
+      "couple of weeks now",
+      "slowing the team down"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Recurring issue persisting 'couple of weeks' with team productivity impact signals growing frustration and potential churn risk if unresolved."
+  },
+  "af113509a3570faf4a9325daf8f2fe23": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "raised this a few times",
+      "team is getting frustrated",
+      "API integration still isn't working"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved API issues and growing team frustration signal mounting dissatisfaction, though no explicit churn intent has been expressed yet."
+  },
+  "83c9f64fddc1cd5d41407425d300993e": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "evaluate alternatives before we renew",
+      "team has basically stopped using it",
+      "sync failures have cost us real time"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Leadership-driven evaluation of alternatives combined with team abandonment and sync failures signals imminent churn risk at renewal."
+  },
+  "d8abfabaef3feefddac50676757f97e9": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "want to escalate this",
+      "looking at competitors",
+      "may not renew"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states leadership is evaluating competitors and renewal is in doubt due to unresolved repeated dashboard outage."
+  },
+  "3d2b8390f28f5947f9b17769a371758c": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": true,
+    "key_signals": [
+      "thinking about cancelling at renewal",
+      "ROI just isn't there",
+      "discuss our contract terms"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states intent to cancel at renewal and cites poor ROI, while requesting contract term discussion indicating active churn consideration."
+  },
+  "23aff347dfa3b5b82f9adc1839ddab48": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": true,
+    "key_signals": [
+      "seriously considering cancelling",
+      "same billing error three months running",
+      "ROI isn't there for us"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states cancellation intent, cites recurring billing failures over three months, and questions ROI while requesting contract discussion."
+  },
+  "d3af5a11ad41b68f45f1cbf62200a029": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "hard to get features adopted",
+      "engagement has been lower than hoped"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Low internal adoption and below-expected engagement indicate risk of underutilization, which commonly precedes churn if unaddressed."
+  },
+  "74378693cff88b2bc3c24d58d91a225a": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "frustrated with ticket resolution time",
+      "support turnaround needs to improve"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Customer expresses team frustration with slow ticket resolution, indicating dissatisfaction with support, though no cancellation or escalation language is present."
+  },
+  "a7551f69c54735ee677330397e1833be": {
+    "sentiment": "neutral",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "app crashing occasionally",
+      "reported it once already"
+    ],
+    "llm_risk_level": "low",
+    "rationale": "Customer is calmly following up on a previously reported bug with no language indicating frustration, escalation, or intent to leave."
+  },
+  "3df4a94432448fa1a64d312d52383d00": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "looking at competitors for a few weeks",
+      "reporting module keeps breaking",
+      "repeated tickets unresolved"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly states they have been evaluating competitors for weeks while citing persistent unresolved issues despite multiple support tickets."
+  },
+  "a8107e3c1b162aa5afb2770913b22f1c": {
+    "sentiment": "negative",
+    "churn_intent_detected": true,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": true,
+    "key_signals": [
+      "stopped using it after last outage",
+      "evaluating alternatives",
+      "winding down our account before renewal"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Customer explicitly requests to wind down account before renewal and is actively evaluating alternatives following an outage that halted team usage."
+  },
+  "b4f705205449731b77580991909d3038": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "keeps crashing for several users",
+      "raised this more than once",
+      "still hasn't been addressed"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved issue ('raised this more than once, still hasn't been addressed') and multi-user impact indicate growing frustration and escalation risk."
+  },
+  "e4bc8a1eecbaea5eceb4194529d4f9fc": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "third ticket on the same bug",
+      "team is frustrated",
+      "frustrated with response times"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Recurring unresolved export bug across three tickets and expressed team frustration signals growing dissatisfaction and escalation risk."
+  },
+  "738b11fc4ae53ed6d4cb590524700116": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "broken on and off for a few weeks",
+      "several tickets",
+      "still isn't working reliably"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved tickets over several weeks for a core reporting module indicates growing frustration and risk of disengagement."
+  },
+  "1040de3dcf9610fe3c2804a3852ddeda": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": false,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "SSO login keeps dropping sessions",
+      "reported it more than once",
+      "frustrating the team"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved SSO issue ('reported it more than once') causing team-wide frustration signals growing dissatisfaction and potential escalation risk."
+  },
+  "9146f29aca248d28311f2986a4e6a35b": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "same error keeps recurring",
+      "reported it three times",
+      "team is frustrated"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved issue reported three times and expressed team frustration signal growing dissatisfaction that could escalate to churn."
+  },
+  "b7154e582ce18ddecfee3dcdcce55256": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "poor response times for weeks",
+      "escalated internally",
+      "team increasingly frustrated"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Customer reports weeks of poor ticket response and internal escalation, indicating growing team frustration but no explicit cancellation intent yet."
+  },
+  "a193cfa3c487df347224a49da087e157": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "third time we've reported it",
+      "remains unresolved",
+      "real headache"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved billing sync error reported three times signals growing frustration and escalation risk without explicit cancellation intent."
+  },
+  "72bb28dc054892819e2f472dd49528c4": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "raised the issue several times",
+      "still isn't resolved",
+      "team is frustrated"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved complaints and expressed team frustration indicate growing dissatisfaction that could escalate to churn if not addressed."
+  },
+  "08c89d678e75c2aaebfa3a408ddf673d": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "team is frustrated",
+      "same permissions error keeps happening",
+      "raised it repeatedly with no lasting fix"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Repeated unresolved permissions error and explicit team frustration signal high dissatisfaction and elevated churn risk."
+  },
+  "2bd7749fe5f193f59aaf689d02e11832": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "persisted for weeks despite multiple tickets",
+      "keeps failing",
+      "extra manual work for the team"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Recurring unresolved webhook failures 'for weeks despite multiple tickets' signal growing frustration and operational impact, elevating churn risk."
+  },
+  "780e5a83229b57ec22b0b864a92ccdbd": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "raised this three times",
+      "still isn't resolved",
+      "team is getting frustrated"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved sync issue raised three times and growing team frustration signal escalating dissatisfaction but no explicit churn intent yet."
+  },
+  "d3e0490e9d49a703f4850a7b0a5eaa3f": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "still isn't working properly",
+      "flagged it last month and again this week",
+      "disrupting our workflow"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved API issue flagged across multiple weeks is causing workflow disruption, signaling growing frustration and escalation risk."
+  },
+  "54b39b214a52892c815e09577826f62c": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "unreliable for weeks",
+      "flagged it repeatedly",
+      "missing important updates"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved issue over weeks with operational impact ('missing important updates') signals frustration and potential churn risk."
+  },
+  "06d14761a759c5c94b69acf87b85c08a": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "reported it multiple times",
+      "weeks now",
+      "slowing everyone down"
+    ],
+    "llm_risk_level": "medium",
+    "rationale": "Repeated unresolved issue 'for weeks' with team-wide impact signals growing frustration and elevated churn risk despite no explicit cancellation threat."
+  },
+  "64263b029647ad65ceb20e82cfa7cb22": {
+    "sentiment": "negative",
+    "churn_intent_detected": false,
+    "escalation_language_detected": true,
+    "refund_or_cancellation_request": false,
+    "key_signals": [
+      "chasing this integration failure for weeks",
+      "raised multiple times still isn't working",
+      "affecting daily operations"
+    ],
+    "llm_risk_level": "high",
+    "rationale": "Repeated unresolved integration failure 'for weeks' impacting 'daily operations' signals critical frustration and high churn risk."
+  }
+}
