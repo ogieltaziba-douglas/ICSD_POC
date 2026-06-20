@@ -16,3 +16,13 @@ __pycache__/
 
 # Preview/launch config
 .claude/
+
+# Working drafts / aids — not committed
+SLIDES.md
+DEMO_SCRIPT.md
+
+# Deck — submitted separately, not via the repo
+Customer_Signal_Detector_Deck.pptx
+
+# Office lock/temp files
+~$*
